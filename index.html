@@ -59,7 +59,7 @@
                 background-image: linear-gradient(#fffdf8, #fffdf8) !important;
                 color: #3d3428 !important;
             }
-            #openingScreen, .hero, .countdown-section, .dua-section {
+            #openingScreen, .countdown-section, .dua-section {
                 background-color: #fffdf8 !important;
                 background-image: linear-gradient(#fffdf8, #fffdf8) !important;
             }
@@ -456,7 +456,7 @@
         /* =========================
            PAGE 1: HERO (NAMES)
         ========================= */
-        .hero {
+        .hero { 
             min-height: 100vh;
             position: relative;
             display: flex;
@@ -466,11 +466,24 @@
             padding: 80px 20px 60px;
             background-color: #fffdf8 !important;
             background-image:
-                radial-gradient(circle at 10% 10%, rgba(232, 213, 165, 0.32), transparent 34%),
-                radial-gradient(circle at 90% 90%, rgba(232, 213, 165, 0.32), transparent 34%),
-                linear-gradient(#fffdf8, #fffdf8) !important;
-            z-index: 2;
-        }
+            linear-gradient(rgba(255, 253, 248, 0.72), rgba(255, 253, 248, 0.72)),
+        url('bg-desktop.jpg') !important;
+    background-size: cover !important;
+    background-position: center center !important;
+    background-repeat: no-repeat !important;
+    z-index: 2;
+}
+        @media (max-width: 768px) {
+    .hero {
+        background-image:
+            linear-gradient(rgba(255, 253, 248, 0.72), rgba(255, 253, 248, 0.72)),
+            url('bg-mobile.jpg') !important;
+    }
+}
+
+            
+                
+ 
 
         .corner {
             position: absolute;
